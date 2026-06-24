@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Bouquet for Via ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500;700&family=Sacramento&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Efek Romantis & Partikel Terbang -->
+    <div class="heart-bg" id="heartBg"></div>
+    <div class="sparkle-overlay"></div>
+
+    <!-- TAMPILAN 0: INTRO LOADING BUNGA CSS MEKAR -->
+    <div class="intro-scene active" id="sceneIntro">
+        <div class="intro-loader">
+            <div class="flower-spinner-css">
+                <div class="petal-css"></div>
+                <div class="petal-css"></div>
+                <div class="petal-css"></div>
+                <div class="petal-css"></div>
+                <div class="petal-css"></div>
+                <div class="petal-css"></div>
+                <div class="core-css"></div>
+            </div>
+            <p class="loading-text">Sebentar ya sayang, bunganya sedang mekar...</p>
+        </div>
+    </div>
+
+    <!-- TAMPILAN 1: Papan Keypad PIN Gembok Romantis -->
+    <div class="scene" id="scenePin">
+        <div class="padlock-card">
+            <div class="lock-icon" id="lockIcon">🔒</div>
+            
+            <div class="pin-display">
+                <p id="pinHintText">Hayoo, apa ya kode jadian kita sayang? 🗓️</p>
+                <div class="dots-container">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <!-- Grid Tombol Angka -->
+            <div class="keypad-grid">
+                <button class="key-btn" onclick="pressKey(1)">1</button>
+                <button class="key-btn" onclick="pressKey(2)">2</button>
+                <button class="key-btn" onclick="pressKey(3)">3</button>
+                <button class="key-btn" onclick="pressKey(4)">4</button>
+                <button class="key-btn" onclick="pressKey(5)">5</button>
+                <button class="key-btn" onclick="pressKey(6)">6</button>
+                <button class="key-btn" onclick="pressKey(7)">7</button>
+                <button class="key-btn" onclick="pressKey(8)">8</button>
+                <button class="key-btn" onclick="pressKey(9)">9</button>
+                <button class="key-btn btn-clear" onclick="clearPin()">⌫</button>
+                <button class="key-btn" onclick="pressKey(0)">0</button>
+                <button class="key-btn btn-ok">❤</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAMPILAN 2: Isi Surat Bersih & Ramai Romantis -->
+    <div class="scene" id="sceneLetter">
+        <div class="content-container">
+            
+            <!-- Bagian 1: CSS Amplop & REAL BOUQUET SHAPED LOVE -->
+            <div class="bouquet-section">
+                <div class="envelope-css-wrapper" id="envelopeWrapper" onclick="openBouquet()">
+                    <div class="envelope-css">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-paper">🌸 Click Me</div>
+                    </div>
+                    <p class="tap-hint">Tap to open bouquet, sayang 💐</p>
+                </div>
+                
+                <!-- Elemen Rangkaian Buket Hati Realistis CSS -->
+                <div class="flowers-bloom-css" id="flowersBloom">
+                    <div class="real-love-bouquet">
+                        <!-- Struktur Pembentuk Kelopak Hati Besar -->
+                        <div class="bouquet-heart-shape">
+                            <div class="rose-node r1">🌹</div>
+                            <div class="rose-node r2">🌸</div>
+                            <div class="rose-node r3">🌹</div>
+                            <div class="rose-node r4">🌸</div>
+                            <div class="rose-node r5">🌹</div>
+                            <div class="rose-node r6">💖</div>
+                            <div class="rose-node r7">🌹</div>
+                            <div class="rose-node r8">🌸</div>
+                            <div class="rose-node r9">🌹</div>
+                            <div class="rose-node r10">💖</div>
+                            <div class="rose-node r11">✨</div>
+                        </div>
+                        <!-- Kertas Pembungkus & Pita Bawah -->
+                        <div class="bouquet-holder-wrap"></div>
+                        <div class="bouquet-ribbon-tie">🎀</div>
+                    </div>
+                    <p class="bouquet-sub-title">A Big Heart Bouquet Just For You 💝</p>
+                </div>
+            </div>
+
+            <!-- KODE AUDIO OTOMATIS (TERSEMBUNYI TANPA TAMPILAN) -->
+            <audio id="mySong" src="musik.mp3" loop></audio>
+
+            <!-- Bagian 2: Kotak Surat Utama -->
+            <div class="main-letter animate-up">
+                <div class="letter-header">
+                    <span class="badge-from">From: Krisna 💖</span>
+                    <span class="badge-to">For: Via Sayang ✨</span>
+                </div>
+                <div class="letter-text">
+                    <p class="text-highlight">I AM SORRY VIA T - T</p>
+                    <p>Aku minta maaf ya sayang. Aku tahu sekarang lebaran sudah lewat, bahkan mungkin belum cukup untuk menghapus rasa kecewa yang kamu rasakan. Tapi aku tetap ingin mengatakannya dengan sungguh-sungguh, karena aku nggak mau diam seolah-olah semuanya baik-baik saja sayang, sementara mungkin di hati kamu ada rasa yang masih mengganjal karena aku.</p>
+                    <p>Maaf kalau selama ini ada sikapku yang bikin kamu kecewa, capek, atau ngerasa nggak dihargai, sayang. Mungkin ada kata-kataku yang terdengar biasa bagiku, tapi ternyata menyakitkan buat kamu. Mungkin ada caraku yang menurutku benar sayang, tapi ternyata bikin kamu merasa sendirian. Dan aku sadar sayang, luka yang nggak sengaja dibuat tetap saja bisa terasa sakit.</p>
+                    <p>Aku nggak mau membela diri terlalu banyak sayang, karena yang paling penting sekarang bukan menjelaskan kenapa aku begitu, tapi bragging bahwa aku salah karena sudah membuat kamu merasa tidak nyaman. Aku menyesal sayang, bukan cuma karena keadaan jadi berubah, tapi karena aku tahu kamu bukan orang yang pantas diperlakukan dengan cara yang bikin hatimu berat, sayang.</p>
+                    <p>Jujur, aku takut kalau kesalahanku membuat kamu perlahan menjauh, sayang. Aku takut kalau kamu jadi kehilangan rasa nyaman saat bicara denganku. Karena tanpa aku sadari sayang, kehadiran kamu sudah jadi sesuatu yang sangat berarti. Bukan cuma karena kita dekat sayang, tapi karena kamu punya tempat sendiri dalam pikiranku, dalam hari-hariku, dan dalam rasa yang susah aku jelaskan dengan kata-kata, walaupun kita terhalang oleh jarak yang tidak bisa dikatakan dekat.</p>
+                    <p>Aku tahu maaf tidak selalu langsung memperbaiki semuanya, sayang. Aku juga tahu kamu mungkin butuh waktu untuk tenang, untuk percaya lagi, atau bahkan untuk melihat apakah aku benar-benar berubah. Dan aku nggak akan memaksa kamu untuk langsung baik-baik saja, sayang. Aku cuma berharap kamu tahu, permintaan maaf ini bukan sekadar kata-kata supaya masalah selesai sayang, tapi bentuk penyesalanku karena aku sangat peduli dan sayang sama kamu.</p>
+                    <p>Kalau aku bisa mengulang keadaan sayang, aku akan memilih tidak merespon seseorang selain kamu didalam hubungan ini. Tapi karena waktu nggak bisa diputar kembali sayang, yang bisa aku lakukan sekarang adalah belajar dari kesalahan ini dan berusaha jadi seseorang yang lebih baik untuk kamu.</p>
+                    <p>Maafkin aku ya, sayang. Bukan karena aku ingin semuanya langsung kembali seperti semula, tapi karena aku benar-benar menyesal sudah membuat hati kamu nggak nyaman. Aku masih ingin tetap ada di dekat kamu sayang, dengan cara yang lebih baik, lebih dewasa, lebih menghargai perasaan kamu dan yang pastinya setia.</p>
+                </div>
+                <div class="heart-divider">💖 ✦ 💖 ✦ 💖</div>
+            </div>
+
+            <!-- Bagian 3: Yang Ingin Aku Perbaiki -->
+            <div class="fix-section">
+                <h3 class="section-title">✨ Janji Kecilku Untuk Memperbaiki</h3>
+                
+                <div class="fix-card">
+                    <div class="fix-num">🌹</div>
+                    <div class="fix-content">
+                        <h4>Lebih Jujur & Terbuka</h4>
+                        <p>Aku ingin lebih terbuka sayang, bukan cuma saat semuanya baik-baik saja, tapi juga saat ada hal yang perlu dibicarakan bersama kamu.</p>
+                    </div>
+                </div>
+
+                <div class="fix-card">
+                    <div class="fix-num">🔒</div>
+                    <div class="fix-content">
+                        <h4>Lebih Menjaga Hatimu</h4>
+                        <p>Aku ingin lebih hati-hati dalam bersikap sayang, karena kepercayaan kamu bukan hal kecil untuk aku sia-siakan begitu saja.</p>
+                    </div>
+                </div>
+
+                <div class="fix-card">
+                    <div class="fix-num">🌱</div>
+                    <div class="fix-content">
+                        <h4>Lebih Dewasa Mendampingimu</h4>
+                        <p>Aku ingin belajar memahami perasaan kamu sayang, tanpa membuat kamu merasa sendirian menghadapi semuanya.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bagian 4: Gallery Polaroid Vertikal Romantis -->
+            <div class="gallery-section">
+                <h3 class="section-title text-center">📸 Serpihan Kenangan Kita</h3>
+                
+                <!-- Foto 1 -->
+                <div class="polaroid-wrapper">
+                    <div class="polaroid-pin">❤️</div>
+                    <img src="foto1.jpg" alt="Via 1" class="gallery-img">
+                    <div class="caption-blur-box">
+                        <p>Foto ini selalu bikin aku ingat kamu selama di pondok, sederhana tapi rasanya bikin dekat.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 2 -->
+                <div class="polaroid-wrapper">
+                    <div class="polaroid-pin">🌸</div>
+                    <img src="foto2.jpg" alt="Via 2" class="gallery-img">
+                    <div class="caption-blur-box">
+                        <p>Setiap kenangan tentang kamu selalu punya cara untuk datang lagi dengan lembut.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 3 -->
+                <div class="polaroid-wrapper">
+                    <div class="polaroid-pin">✨</div>
+                    <img src="foto3.jpg" alt="Via 3" class="gallery-img">
+                    <div class="caption-blur-box">
+                        <p>Ada hal-hal kecil tentang kamu yang tetap tinggal di pikiranku sampai sekarang.</p>
+                    </div>
+                </div>
+
+                <!-- Foto 4 -->
+                <div class="polaroid-wrapper">
+                    <div class="polaroid-pin">💖</div>
+                    <img src="foto4.jpg" alt="Via 4" class="gallery-img">
+                    <div class="caption-blur-box">
+                        <p>Dan dari semua itu, aku masih ingin belajar hadir untuk kamu dengan cara yang lebih baik.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bagian 5: Pesan Penutup (Tempat Hatiku Pulang) -->
+            <div class="hope-section closing-message-card">
+                <h3 class="hope-title puitis-title">Tempat Hatiku Pulang 🤍</h3>
+                <div class="closing-text-box">
+                    <p>Setelah semua pertikaian yang terjadi selama beberapa hari ini, aku sadar bahwa yang paling aku takuti bukanlah pertengkaran kita, melainkan kehilanganmu, sayang.</p>
+                    <p>Aku tahu mungkin kita sama-sama terluka, sama-sama lelah, dan sama-sama kecewa. Tapi di tengah semua itu, ada satu hal yang tidak berubah: perasaanku kepadamu sayang.</p>
+                    <p>Aku tidak meminta kita kembali seolah tidak pernah terjadi apa-apa sayang. Aku hanya ingin kita memberi kesempatan pada hati yang pernah begitu yakin memilih satu sama lain. Karena bagiku sayang, apa yang kita miliki terlalu indah untuk berakhir hanya karena kita sedang berada di masa yang sulit.</p>
+                    <p>Kalau cinta kita pernah cukup kuat untuk membuat kita bertahan sejauh ini, aku percaya cinta itu juga cukup kuat untuk memperbaiki apa yang sedang retak hari ini, sayang.</p>
+                    <p>Jadi, izinkan aku jujur untuk sekali ini saja sayang: aku masih ingin kamu. Aku masih ingin kita. Dan jika masih ada sedikit ruang di hatimu, aku ingin mengisinya kembali, bukan dengan janji yang sempurna sayang, tetapi dengan usaha yang lebih sungguh-sungguh dari sebelumnya.</p>
+                    <p>Karena sejauh apa pun kita berjalan menjauh sayang, hatiku masih pulang ke tempat yang sama—kepadamu. 🤍</p>
+                </div>
+            </div>
+
+            <!-- Bagian 6: Harapan Kecilku & Catatan Tambahan -->
+            <div class="hope-section glitter-border">
+                <h3 class="hope-title">Harapan Kecilku <span>✦</span></h3>
+                <p>Semoga setelah ini, kita bisa bicara dengan hati yang lebih pelan ya sayang. Aku tidak meminta semuanya langsung kembali seperti dulu. Aku hanya berharap kamu tahu bahwa aku benar-benar peduli, benar-benar menyesal, dan benar-benar ingin menjadi lebih baik sayang.</p>
+                <p class="p-note">Maaf ya sayang aku ga pandai meminta maaf secara online, cuma ini yang bisa aku lakuin saat ini, dan terima kasih banyak kalau kamu udah buka ini sayang. 🥺👉👈</p>
+            </div>
+
+            <!-- Bagian 7: Footer -->
+            <div class="custom-footer">
+                ✨ Created with endless love & care just for Via. ✨<br>
+                🧸 I hope this brings a little smile to your beautiful face. 🧸
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
